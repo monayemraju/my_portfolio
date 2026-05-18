@@ -168,19 +168,19 @@ html {
     height: 30px;
 }
 
-.hero-text button {
+.hero-text a {
     background-color: #0099ff;
     color: #fff;
-    padding: 7px 10px;
+    padding: 8px 12px;
     border: 1px solid #0099ff;
     border-radius: 30px;
-    font-size: 1.2rem;
+    font-size: 1rem;
     font-weight: 500;
     cursor: pointer;
     margin-top: 30px;
 }
 
-.hero-text button:hover {
+.hero-text a:hover {
     background-color: #05071c;
     border: 1px solid #0099ff;
     color: #fff;
